@@ -32,8 +32,8 @@
             <input type="radio" id="COS60007" name="unit" value="COS60007">
             <label for="COS60007">COS60007</label><br>
             <label for="tutor">Your Tutor:</label>
-            <select name="cars" id="cars" required="required">
-            <option value="Please Select">Please Select</option>
+            <select name="tutor" id="tutor" required="required">
+            <option value="">Please Select</option>
             <option value="Rahul">Rahul</option>
             <option value="Lamia">Lamia</option>
             <option value="Christopher">Christopher</option>
@@ -57,9 +57,9 @@
         <fieldset>
             <legend>Preferred Date / Time</legend><br>
             <label for="preferred_date">Date</label>
-            <input type="date" name="preferred_date" placeholder="dd/mm/yyyy" pattern="\d{2}/\d{2}/\d{4}"><br>
+            <input type="date" id="preferred_date" name="preferred_date" ><br>
             <label for="preferred_time">Time</label>
-            <input type="time" name="preferred_time" placeholder="hh:mm" pattern="\d{2}:\d{2}"><br>
+            <input type="time" id="preferred_time" name="preferred_time"><br>
         </fieldset>
         <input type="submit" value="Book">
         <input type="reset" value="Reset form">
